@@ -41,7 +41,7 @@ Everything is in `home.md`, from top to bottom:
 
 To add an activity, copy one, from its `##` heading to the `---` line after it, then add it to the Session Outline. Each `##` heading is also a link in the sidebar.
 
-**Show it side by side:** put this page and the tool you're teaching next to each other, in a split tab or two windows. The page fits half a screen, and its activity links open in a new tab, so the steps stay in view. The last example link below is set up for this, with larger text and no sidebar.
+**Show it side by side:** put this page and the tool you're discussing next to each other, in a split tab or two windows. The page fits half a screen, and its activity links open in a new tab, so the steps stay in view. The last example link below is set up for this, with larger text and no sidebar.
 
 **Copy buttons:** add `&code-copy=true` to your Docsify-This link, as in the examples below, and each address or line of code in a code block gets a **Copy** button.
 
