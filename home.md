@@ -13,7 +13,7 @@ A hands-on session for educators
 > - Publish a Markdown file as a web page with Docsify-This
 > - Choose how your page looks, and share its link
 
-**Present this page:** [on a projector or shared screen](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop-page/main&homepage=home.md&sidebar=true&maxLevel=2&close-sidebar=true&font-family=Open%20Sans,sans-serif&font-size=36px&header-weight=600&max-width=80&dark-mode=on&hide-credits=true ":target=_blank") – in large type, in dark mode
+**Set up your screen:** put this page and [Docsify-This](https://docsify-this.net ":target=_blank") side by side, in a split tab or two windows, so you can see each step as you try it
 
 ---
 
@@ -25,7 +25,7 @@ A hands-on session for educators
 | Activity 1: Publish a Page | Publish your first page | 15 min |
 | Quick Pause | Ask a question | 5 min |
 | Activity 2: Make It Yours | Design a page and share it | 20 min |
-| Wrap-Up and Common Questions | Pick your next step | 10 min |
+| Wrap-Up | Pick your next step | 10 min |
 
 ## Markdown Basics
 
@@ -40,7 +40,7 @@ A hands-on session for educators
 | `[Link text](https://example.com)` | [Link text](https://example.com) |
 | `![Image description](photo.jpg)` | An image, described for screen readers |
 
-**More:** [Learn Markdown in 60 seconds](https://commonmark.org/help/)
+**More:** [Learn Markdown in 60 seconds](https://commonmark.org/help/ ":target=_blank")
 
 ---
 
@@ -60,7 +60,9 @@ Turn a Markdown file that's already online into a web page.
 
 The address to copy is in your browser's address bar, and ends in `README.md`:
 
-`https://github.com/paulhibbitts/demo-markdown-file/blob/main/README.md`
+```text
+https://github.com/paulhibbitts/demo-markdown-file/blob/main/README.md
+```
 
 </details>
 
@@ -80,10 +82,14 @@ The address to copy is in your browser's address bar, and ends in `README.md`:
 
 The same Markdown can look very different. Publish this [example article](https://github.com/hibbitts-design/docsify-this-one-page-article/blob/main/home.md ":target=_blank") your way.
 
-1. **Copy** its address and paste it into the [Web Page Builder](https://docsify-this.net ":target=_blank")
+```text
+https://github.com/hibbitts-design/docsify-this-one-page-article/blob/main/home.md
+```
+
+1. **Copy** the address above and paste it into the [Web Page Builder](https://docsify-this.net ":target=_blank")
 2. **Pick** a style below, or make up your own
 3. **Choose** a page layout, then **Show More Page Appearance Options »** for fonts, sizes and colours
-4. **Publish** it, then **share** your link in the [Shared Notes](https://docs.google.com/document/)
+4. **Publish** it, then **share** your link in the [Shared Notes](https://docs.google.com/document/ ":target=_blank")
 
 | Style | Try |
 |---|---|
