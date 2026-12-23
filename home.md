@@ -13,7 +13,7 @@ A hands-on session for educators
 > - Publish a Markdown file as a web page with Docsify-This
 > - Choose how your page looks, and share its link
 
-**Set up your screen:** put this page and [Docsify-This](https://docsify-this.net ":target=_blank") side by side, in a split tab or two windows, so you can see each step as you try it
+**Your screen, your way:** read this page on its own, or side by side with [Docsify-This](https://docsify-this.net ":target=_blank") in a split tab or two windows
 
 ---
 
