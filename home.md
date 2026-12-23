@@ -4,8 +4,6 @@ A hands-on session for educators
 
 **When and where:** Your Date · 1:00–2:00 pm · Your Location
 
-![Multiple people at a table sketching on PostIt notes](images/3343696373_40d3c17909_o.jpg ':class=banner-image')
-
 **Follow along** on this page, **try** the two activities, and **share** what you make. It all happens in your browser, with nothing to install.
 
 > [!TIP]

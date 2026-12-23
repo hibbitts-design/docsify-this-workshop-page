@@ -33,7 +33,7 @@ Make It Yours
 
 Everything is in `home.md`, from top to bottom:
 
-- **The top** – the title, date, time and place, banner and learning objectives
+- **The top** – the title, date, time and place, and learning objectives
 - **Session Outline** – what you're doing, how people join in and how long it takes
 - **Activities** – numbered steps, with an answer people can open
 - **Wrap-Up, What's Next and Common Questions** – useful after the session too
@@ -42,9 +42,6 @@ Everything is in `home.md`, from top to bottom:
 To add an activity, copy one, from its `##` heading to the `---` line after it, then add it to the Session Outline. Each `##` heading is also a link in the sidebar.
 
 **Present it:** the **Present this page** link opens the page in large type and dark mode, with the sidebar closed. After copying this template, change `hibbitts-design/docsify-this-workshop-page` in that link to your own repository.
-
-> [!TIP]
-> The banner image goes in the `images/` folder.
 
 Docsify-This Examples
 ---
